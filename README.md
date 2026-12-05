@@ -1,4 +1,4 @@
-<img src="profile-banner.svg" width="920" alt="Samira Salari, ecommerce developer. Shopify, WordPress and WooCommerce." />
+<img src="profile-banner.svg" width="920" alt="Samira S., ecommerce developer. Shopify, WordPress and WooCommerce." />
 
 I build storefronts that are easy to shop on mobile and straightforward to maintain. I focus on collection structure, product filters, and theme customization.
 
